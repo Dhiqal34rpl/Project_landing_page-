@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - Delizioso</title>
+    <link rel="stylesheet" href="loginpage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="index.html" class="btn-back">← Kembali</a>
+
+    <main class="split-container">
+        
+        <div class="login-section">
+            <div class="login-card animate-bounce-in">
+                
+                <div class="login-header">
+                    <h2>Delizioso<span>.</span></h2>
+                    <p>Selamat datang kembali! Silakan masuk ke akun Anda.</p>
+                </div>
+
+                <form action="#" onsubmit="event.preventDefault(); alert('Login Berhasil!');">
+                    
+                    <div class="input-field">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Alamat Email</label>
+                    </div>
+
+                    <div class="input-field">
+                        <input type="password" id="password" required placeholder=" ">
+                        <label for="password">Kata Sandi</label>
+                    </div>
+
+                    <div class="login-options">
+                        <label class="remember-me">
+                            <input type="checkbox"> Ingat Saya
+                        </label>
+                        <a href="#" class="forgot-pass">Lupa Sandi?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">Masuk Sekarang</button>
+                </form>
+
+                <div class="login-footer">
+                    <p>Belum punya akun? <a href="#">Daftar di sini</a></p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="image-section">
+            <div class="image-overlay">
+                <div class="overlay-text">
+                    <h3>Tempat Nyaman, Rasa Berkesan</h3>
+                    <p>Nikmati perpaduan rasa pizza autentik dan burger premium langsung dari oven kami.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>

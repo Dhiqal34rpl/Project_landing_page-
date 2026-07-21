@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Sekarang - Delizioso</title>
+    <link rel="stylesheet" href="pesansekarang.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Delizioso<span>.</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="order-container animate-fade-in">
+        <div class="order-box">
+            
+            <div class="order-form-section">
+                <h2>Formulir Pemesanan</h2>
+                <p class="subtitle">Isi data diri Anda untuk memulai petualangan rasa</p>
+                
+                <form action="#" onsubmit="event.preventDefault(); alert('Pesanan Anda berhasil dikirim!');">
+                    <div class="input-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Nomor WhatsApp</label>
+                        <input type="tel" id="phone" placeholder="Contoh: 08123456789" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="address">Alamat Pengiriman</label>
+                        <textarea id="address" rows="3" placeholder="Tulis alamat lengkap rumah Anda" required></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="menu-select">Pilih Menu Utama</label>
+                        <select id="menu-select" required>
+                            <option value="" disabled selected>-- Pilih Makanan --</option>
+                            <option value="burger-cheese">Master Cheese Burger (Rp 45.000)</option>
+                            <option value="burger-bbq">Smoked BBQ Burger (Rp 52.000)</option>
+                            <option value="pizza-pepperoni">Meat Pepperoni Pizza (Rp 85.000)</option>
+                            <option value="pizza-margherita">Classic Margherita Pizza (Rp 70.000)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="notes">Catatan Tambahan (Opsional)</label>
+                        <input type="text" id="notes" placeholder="Contoh: Tanpa bawang, extra keju, dll.">
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pesanan via WA</button>
+                </form>
+            </div>
+
+            <div class="order-info-section">
+                <div class="info-content">
+                    <h3>Kenapa Belanja di Delizioso?</h3>
+                    <div class="info-item">
+                        <span class="icon">⏱️</span>
+                        <div>
+                            <h4>Proses Cepat</h4>
+                            <p>Pesanan langsung dibuat setelah konfirmasi masuk.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🚴</span>
+                        <div>
+                            <h4>Kurir Ramah</h4>
+                            <p>Pengantaran aman menggunakan kotak pelindung suhu makanan.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🔥</span>
+                        <div>
+                            <h4>Pasti Hangat</h4>
+                            <p>Kami menjamin makanan sampai dalam kondisi prima dan hangat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Delizioso Resto. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

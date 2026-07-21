@@ -1,0 +1,248 @@
+/* --- Reset & Variabel --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary: #ff4757;
+    --primary-hover: #ff6b81;
+    --dark: #2f3542;
+    --light: #ffffff;
+    --gray: #747d8c;
+    --bg: #f1f2f6;
+    --input-bg: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+/* --- Navigation --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--light);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+header .logo span {
+    color: var(--primary);
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin-left: 30px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: var(--primary);
+}
+
+/* --- Container Utama --- */
+.order-container {
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+}
+
+/* Kotak Formulir & Info (Split Screen) */
+.order-box {
+    display: flex;
+    background-color: var(--light);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Sisi Formulir */
+.order-form-section {
+    flex: 1.2;
+    padding: 45px;
+}
+
+.order-form-section h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.order-form-section .subtitle {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Elemen Input & Efek Animasi Focus */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group input, 
+.input-group textarea, 
+.input-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid transparent;
+    background-color: var(--input-bg);
+    border-radius: 12px;
+    font-size: 14px;
+    color: var(--dark);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efek ketika input diklik (Focus) */
+.input-group input:focus, 
+.input-group textarea:focus, 
+.input-group select:focus {
+    background-color: var(--light);
+    border-color: var(--primary);
+    box-shadow: 0 0 10px rgba(255, 71, 87, 0.15);
+}
+
+/* Tombol Kirim dengan Animasi Ripple/Scale */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary);
+    color: var(--light);
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(255, 71, 87, 0.3);
+    transition: transform 0.2s, background-color 0.3s, box-shadow 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 71, 87, 0.4);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+/* Sisi Info Kanan */
+.order-info-section {
+    flex: 0.8;
+    background: linear-gradient(135deg, var(--primary), #ff6b81);
+    color: var(--light);
+    padding: 45px;
+    display: flex;
+    align-items: center;
+}
+
+.info-content h3 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-item .icon {
+    font-size: 24px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px;
+    border-radius: 10px;
+    line-height: 1;
+}
+
+.info-item h4 {
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+.info-item p {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--dark);
+    color: var(--light);
+    font-size: 14px;
+}
+
+/* --- Animasi Masuk Halaman --- */
+.animate-fade-in {
+    animation: scaleUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes scaleUp {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* --- Responsif Konten --- */
+@media (max-width: 868px) {
+    .order-box {
+        flex-direction: column;
+    }
+    .order-info-section {
+        display: none; /* Sembunyikan bagian info kanan di layar kecil agar fokus ke form */
+    }
+    .order-form-section {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    header nav {
+        display: none;
+    }
+    .order-container {
+        padding: 30px 4%;
+    }
+}

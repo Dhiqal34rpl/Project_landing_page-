@@ -1,0 +1,435 @@
+/* ==========================================================================
+   1. RESET & VARIABLE GLOBAL (Berlaku untuk semua perangkat)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: #ff4757;
+    --secondary-color: #ffa502;
+    --dark-color: #2f3542;
+    --light-color: #ffffff;
+    --gray-color: #747d8c;
+    --bg-light: #f1f2f6;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--dark-color);
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. GAYA UTAMA & DESKTOP / LAPTOP (Layar Lebar > 1024px)
+   ========================================================================== */
+
+/* Navigation / Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--light-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+header .logo span {
+    color: var(--primary-color);
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* Tombol Masuk/Login khusus di Nav */
+header nav ul li a.btn-login-nav {
+    color: var(--primary-color); 
+    border: 2px solid var(--primary-color);
+    padding: 6px 18px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+header nav ul li a.btn-login-nav:hover {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+/* Tombol-Tombol Umum */
+.btn-primary, .btn-primary-small, .btn-secondary {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary-small {
+    padding: 8px 20px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--dark-color);
+    border: 2px solid var(--dark-color);
+    margin-left: 15px;
+}
+
+.btn-primary:hover, .btn-primary-small:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 71, 87, 0.6);
+}
+
+.btn-secondary:hover {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    min-height: 85vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: var(--primary-color);
+}
+
+.hero-text p {
+    color: var(--gray-color);
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Menu Section */
+.menu-section {
+    padding: 80px 8%;
+    background-color: var(--light-color);
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.menu-section .subtitle {
+    color: var(--gray-color);
+    margin-bottom: 50px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    background: var(--bg-light);
+    border-radius: 20px;
+    padding: 25px;
+    width: 320px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover .card-img img {
+    transform: scale(1.1);
+}
+
+.menu-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    color: var(--gray-color);
+    font-size: 14px;
+    margin-bottom: 20px;
+    min-height: 66px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-footer .price {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.btn-order {
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-order:hover {
+    background-color: #e69500;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   3. IPAD & TABLET RESPONSIVE (Lebar Layar 768px - 1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .menu-container {
+        gap: 20px;
+    }
+
+    .menu-card {
+        width: 45%; /* Menampilkan 2 kolom sejajar di layar tablet */
+    }
+}
+
+/* ==========================================================================
+   4. MOBILE / HP RESPONSIVE (Lebar Layar < 767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    /* Menyederhanakan Menu Navigasi Atas khusus untuk Mobile */
+    header nav ul {
+        gap: 8px;
+    }
+
+    header nav ul li {
+        margin: 0 4px;
+    }
+
+    header nav ul li a {
+        font-size: 12px;
+    }
+
+    header nav ul li a.btn-login-nav {
+        padding: 4px 10px;
+        border-width: 1px;
+    }
+
+    header .btn-primary-small {
+        display: none; /* Menyembunyikan tombol pesanan luar di navbar HP agar muat */
+    }
+
+    /* Hero bertumpuk vertikal: Gambar dulu di atas, lalu tulisan di bawah */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 30px 5%;
+        min-height: auto;
+    }
+
+    .hero-text {
+        padding-right: 0;
+        margin-top: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /* Tombol hero disusun vertikal di HP */
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .btn-secondary {
+        margin-left: 0;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .btn-primary {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* Susunan Menu Makanan Mobile */
+    .menu-section {
+        padding: 50px 5%;
+    }
+
+    .menu-section h2 {
+        font-size: 28px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-card {
+        width: 100%; /* Kartu makanan melebar penuh mengikuti lebar HP */
+        max-width: 340px;
+    }
+}
+
+/* ==========================================================================
+   5. SISTEM ANIMASI (CSS Keyframes)
+   ========================================================================== */
+
+/* Efek Muncul Pertama Kali (Fade In) */
+.animate-fade-in {
+    animation: fadeIn 1.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Efek Gambar Melayang Halus (Floating) */
+.animate-float {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
